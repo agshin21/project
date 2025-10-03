@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container{
+    width: 100%;
+    max-width: 1440px;
+
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between; 
+    padding: 20px 0;
+    border-bottom: 1px solid lightgrey;   
+}
+
+nav a{
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: 600;
+}
+
+nav h3{
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+    margin-left: 80px;
+}
+
+.navLinks{
+    display: flex;
+    gap: 40px;
+}
+
+.navLinks a{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: gray;
+    font-size: 18px;
+    font-weight: 900;
+    
+} 
+
+.btn{
+    border-radius: 8px;
+    padding: 10px 20px;
+    border: none;
+    margin-right: 80px;
+    font-weight: 700;
+}
+
+.loginBtn{ 
+    background-color: #EEF2FF;
+    color: #4338CA;
+    margin-right: 8px;
+}
+
+.actionBtn{
+    background-color: #4338CA;
+    color: #EEF2FF;
+}
+
+.firstSection .flexDiv{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.firstSection .leftDiv h1{
+    line-height: 50px;
+}
+
+.firstSection .leftDiv h1 span{
+    color: #4F46E5;
+}
+
+.firstSection .leftDiv p{
+    color: gray;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.firstSection .leftDiv button{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border: none;
+    font-size: 18px;
+    font-weight: 600;
+    background: #FB0074;
+    background: linear-gradient(90deg, rgba(251, 0, 116, 1) 0%, rgba(169, 0, 242, 1) 50%);
+    border-radius: 8px;
+    color: white;
+}
+
+.firstSection .rightDiv{
+    border: 1px solid #A7A2F2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 40px 80px 40px;
+    width: fit-content;
+    border-radius: 8px;
+}
+
+.firstSection .rightDiv .infoDiv{
+    margin: 50px 0px 20px 0px;
+}
+
+.firstSection .rightDiv .btnContainer{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.firstSection .rightDiv .secondBtn{
+    background-color: #B1B2F8;
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    border: none;
+}
+
+.firstSection .rightDiv .mainBtn{
+    height: 90px;
+    width: 90px;
+    background: #FB0074;
+    background: linear-gradient(90deg, rgba(251, 0, 116, 1) 0%, rgba(169, 0, 242, 1) 50%);
+    border-radius: 100%;
+    border: none;
+}
+
+.firstSection .rightDiv .continueBtn{
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+    border: none;
+    background-color: #A7A2F2;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-top: 50px;
+}
+
