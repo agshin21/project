@@ -51,9 +51,15 @@ nav h3{
     justify-content: center;
     color: gray;
     font-size: 18px;
-    font-weight: 900;
-    
+    font-weight: 900
+    transition: all 0.2s ease-in;
 } 
+
+.navLinks a:hover{
+    color: #4338CA;
+    transition: all 0.2s ease-in;
+    scale: 1.1;
+}
 
 .btn{
     border-radius: 8px;
@@ -67,31 +73,54 @@ nav h3{
     background-color: #EEF2FF;
     color: #4338CA;
     margin-right: 8px;
+    transition: all 0.2s ease-in;
 }
+
+.loginBtn:hover{ 
+    background-color: #afc2fd;
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+    scale: 1.1;
+}
+
 
 .actionBtn{
     background-color: #4338CA;
     color: #EEF2FF;
+    transition: all 0.2s ease-in;
+}
+
+.actionBtn:hover{
+    background-color: #afc2fd;
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+    scale: 1.1;
 }
 
 .firstSection .flexDiv{
     display: flex;
-    gap: 50px;
+    gap: 100px;
     align-items: center;
+    margin-left: 200px;
+    margin-top: 100px;
+    size: 200px;
 }
 
 .firstSection .leftDiv h1{
     line-height: 50px;
+    font-family: "Roboto", sans-serif;
 }
 
 .firstSection .leftDiv h1 span{
     color: #4F46E5;
+    font-family: "Roboto", sans-serif;
 }
 
 .firstSection .leftDiv p{
     color: gray;
     font-size: 18px;
     margin: 20px 0;
+    font-family: "Roboto", sans-serif;
 }
 
 .firstSection .leftDiv button{
@@ -106,7 +135,16 @@ nav h3{
     background: linear-gradient(90deg, rgba(251, 0, 116, 1) 0%, rgba(169, 0, 242, 1) 50%);
     border-radius: 8px;
     color: white;
+    transition: all 0.2s ease-in;
+
 }
+
+.firstSection .leftDiv button:hover{
+    scale: 1.1;
+    transition: all 0.2s ease-in;
+    cursor: pointer;
+}
+
 
 .firstSection .rightDiv{
     border: 1px solid #A7A2F2;
@@ -121,6 +159,20 @@ nav h3{
 .firstSection .rightDiv .infoDiv{
     margin: 50px 0px 20px 0px;
 }
+
+.firstSection .rightDiv .infoDiv span{
+    font-size: 13px;
+    margin-left: 13px;
+    color: gray;
+    margin-top: 13px;
+}
+
+.firstSection .rightDiv .infoDiv p{
+    font-size: 40px;
+    font-weight: 500;
+    margin-top: 5px;
+}
+
 
 .firstSection .rightDiv .btnContainer{
     display: flex;
@@ -145,6 +197,11 @@ nav h3{
     border: none;
 }
 
+.firstSection .rightDiv .mainBtn:hover{
+    cursor: pointer;
+}
+
+
 .firstSection .rightDiv .continueBtn{
     display: flex;
     align-items: center;
@@ -152,8 +209,19 @@ nav h3{
     border: none;
     background-color: #A7A2F2;
     color: white;
-    font-size: 16px;
+    font-size: 18px;
     border-radius: 5px;
     margin-top: 50px;
+    height: 40px;
+    width: 130px;
+    padding-left: 10px;
+    transition: all 0.2s ease-in;
 }
+
+.firstSection .rightDiv .continueBtn:hover{
+    scale: 1.1;
+    transition: all 0.2s ease-in;
+    cursor: pointer;
+}
+
 
